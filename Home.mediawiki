@@ -14,12 +14,12 @@ __TOC__
 ====Delegasi====
 ==Metode==
 ===Chart===
-====Orientasi====
 ====Realisasi====
+====Orientasi====
 ===Bagan===
 ====Finalisasi====
-====Formulasi====
-===Skema===
 ====Polarisasi====
+===Skema===
+====Formulasi====
 ====Komposisi====
 ==''Referensi''==
