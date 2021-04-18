@@ -1,0 +1,25 @@
+Welcome to the Magisk wiki!
+
+__TOC__
+
+==Desain==
+===Objek===
+====Subjek====
+====Prinsip====
+===Kelas===
+====Operasi====
+====Properti====
+===Model===
+====Korelasi====
+====Delegasi====
+==Metode==
+===Chart===
+====Orientasi====
+====Realisasi====
+===Bagan===
+====Finalisasi====
+====Formulasi====
+===Skema===
+====Polarisasi====
+====Komposisi====
+==''Referensi''==
