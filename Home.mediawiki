@@ -25,3 +25,4 @@ __TOC__
 
 ==''Referensi''==
 * [[How do I root my Android device?|https://android.stackexchange.com/questions/1184/how-do-i-root-my-android-device]]
+* [[Fungsi, Modul Serta Perbandingan Magisk Vs SuperSU|https://ngetricks.com/apa-itu-magisk-fungsi-modul-serta-perbandingan-magisk-vs-supersu/#Dowload_Magisk_All_Version]]
